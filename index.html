@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gutierrez | Organização de Processos, Dados e Software Enxuto</title>
+  <meta name="description" content="Engenharia de dados na borda (Edge Big Data), BI, integração de ERPs e desenvolvimento de software enxuto para operações reais.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">Gutierrez<span class="dot">.</span></a>
+      <nav class="nav-links">
+        <a href="#atuacao">Atuação</a>
+        <a href="#arquitetura">Abordagem</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato" class="btn-nav">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Organizador de Processos com Tecnologia</span>
+        <h1>Dados confiáveis e software enxuto para destravar operações reais.</h1>
+        <p class="hero-subtitle">
+          Integro ERPs legados, estruturo pipelines analíticos de baixo custo computacional (<em>Edge Big Data</em>) e desenvolvo aplicações web sob medida para apoiar decisões no dia a dia.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver soluções e projetos</a>
+          <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frentes de Atuação -->
+    <section id="atuacao" class="section bg-subtle">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frentes de Atuação</h2>
+          <p>Soluções desenhadas para resolver gargalos operacionais sem adicionar complexidade desnecessária.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-tag">Dados &amp; BI</div>
+            <h3>Engenharia de Dados &amp; Edge Big Data</h3>
+            <p>
+              Extração e tratamento de dados de múltiplos SGBDs (Oracle, SQL Server, PostgreSQL, Firebird e SQLite) para camadas analíticas em Parquet e DuckDB, garantindo dashboards rápidos sem sobrecarregar o banco da operação.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Sistemas &amp; Fluxos</div>
+            <h3>Software Web &amp; Automação</h3>
+            <p>
+              Desenvolvimento de aplicações leves e modulares (Python, Flask, .NET e JavaScript puro) para rotinas de pedidos, entregas, caixa e integrações comerciais onde planilhas já não atendem.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Borda &amp; IA Local</div>
+            <h3>Telemetria &amp; Inteligência Local</h3>
+            <p>
+              Captura autônoma de dados em campo com microcontroladores (Raspberry Pi e CircuitPython) e pipelines locais de busca semântica (RAG com Ollama) para consulta rápida a bases técnicas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abordagem / Diferencial -->
+    <section id="arquitetura" class="section">
+      <div class="container">
+        <div class="split-layout">
+          <div>
+            <span class="section-kicker">Princípios de Engenharia</span>
+            <h2>Simplicidade arquitetural antes de infraestrutura pesada</h2>
+            <p>
+              Muitas operações sofrem não pela falta de dados, mas por ferramentas lentas, acopladas ao sistema transacional ou caras demais para manter.
+            </p>
+            <p>
+              Meu trabalho parte do mapeamento prático do processo para entregar ferramentas portáteis, auditáveis e compatíveis com a realidade do ambiente — separando o processamento analítico (OLAP) da operação diária (OLTP).
+            </p>
+          </div>
+
+          <div class="metrics-box">
+            <div class="metric-item">
+              <strong>Desacoplamento OLTP / OLAP</strong>
+              <span>Consultas gerenciais e indicadores rodando fora do servidor crítico do ERP.</span>
+            </div>
+            <div class="metric-item">
+              <strong>Baixa Pegada Computacional</strong>
+              <span>Uso estratégico de Apache Parquet, DuckDB e stacks web leves sem dependências pesadas.</span>
+            </div>
+            <div class="metric-item">
+              <strong>Evolução Incremental</strong>
+              <span>Entrega rápida de módulos funcionais validados direto no fluxo real da equipe.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos em Destaque -->
+    <section id="projetos" class="section bg-subtle">
+      <div class="container">
+        <div class="section-header">
+          <h2>Projetos &amp; Arquiteturas</h2>
+          <p>Exemplos de soluções aplicadas a dados, sistemas operacionais e computação de borda.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Engenharia de Dados</span>
+              <h3>Toolkit Edge Big Data Multi-ERP</h3>
+            </div>
+            <p>
+              Pipeline modular em Python para extração incremental de bancos transacionais (Oracle, SQL Server, Firebird, PostgreSQL), conversão em Parquet e consolidação analítica em DuckDB seguindo arquitetura medalhão.
+            </p>
+            <div class="tech-list">
+              <span>Python</span>
+              <span>DuckDB</span>
+              <span>Parquet</span>
+              <span>SQLAlchemy</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Aplicação Web</span>
+              <h3>Gestão Operacional de Pedidos, Entregas e Caixa</h3>
+            </div>
+            <p>
+              Sistema web enxuto construído para controlar o ciclo completo entre lançamento de pedidos, expedição e fechamento financeiro diário, focado em velocidade de operação e baixo consumo de recursos.
+            </p>
+            <div class="tech-list">
+              <span>Python / Flask</span>
+              <span>PostgreSQL / SQLite</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">IA &amp; Conhecimento</span>
+              <h3>Indexador Local de Documentação (RAG)</h3>
+            </div>
+            <p>
+              Motor local de indexação e recuperação semântica de notas técnicas e históricos em Markdown utilizando embeddings locais e armazenamento vetorial leve, sem envio de dados para nuvem externa.
+            </p>
+            <div class="tech-list">
+              <span>Python</span>
+              <span>Ollama</span>
+              <span>SQLite</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Hardware &amp; Borda</span>
+              <h3>Datalogger Ambiental Offline</h3>
+            </div>
+            <p>
+              Sistema embarcado baseado em Raspberry Pi Pico para leitura contínua de sensores e gravação resiliente em armazenamento local, projetado para ambientes sem conectividade constante.
+            </p>
+            <div class="tech-list">
+              <span>Raspberry Pi Pico</span>
+              <span>CircuitPython</span>
+              <span>Sensores IoT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section">
+      <div class="container contact-box">
+        <h2>Vamos conversar sobre processos, dados ou inovação?</h2>
+        <p>
+          Aberto a trocas técnicas, parcerias em projetos de inovação e diagnósticos de arquitetura de dados e automação.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:gutierrez.asd@hotmail.com" class="btn btn-primary">gutierrez.asd@hotmail.com</a>
+          <a href="https://github.com/gutierrezgpi" target="_blank" rel="noopener" class="btn btn-secondary">Perfil no GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <span>Gutierrez Rodrigues Gonçalves — Juazeiro do Norte, CE</span>
+      <span>HTML5 &amp; CSS3 puro • Hospedado via GitHub Pages</span>
+    </div>
+  </footer>
+
+</body>
+</html>
