@@ -217,17 +217,18 @@
           <article class="project-card reveal">
             <div class="project-top">
               <span class="project-type">Engenharia de Dados</span>
-              <h3>Toolkit Edge Big Data Multi-ERP</h3>
+              <h3>DB Manager: Inventário e Extração de Bancos</h3>
             </div>
             <p>
-              Pipeline modular em Python para extração incremental de bancos transacionais (Oracle, SQL Server, Firebird, PostgreSQL), conversão em Parquet e consolidação analítica em DuckDB seguindo arquitetura medalhão.
+              Ingestor em Python que faz a entrada do pipeline de dados: conecta a bancos relacionais (Oracle, SQL Server, PostgreSQL, Firebird e SQLite), classifica as tabelas por volume em curva ABC e extrai o conteúdo em lotes para Parquet, com conferência de contagem e views em DuckDB para que as etapas seguintes trabalhem fora do banco de origem.
             </p>
             <ul class="tech-list" aria-label="Tecnologias">
               <li>Python</li>
-              <li>DuckDB</li>
-              <li>Parquet</li>
               <li>SQLAlchemy</li>
+              <li>Parquet</li>
+              <li>DuckDB</li>
             </ul>
+            <a href="https://github.com/gutierrezgpi/db-manager" target="_blank" rel="noopener" class="project-link">Ver código no GitHub <span aria-hidden="true">&rarr;</span></a>
           </article>
 
           <article class="project-card reveal">
