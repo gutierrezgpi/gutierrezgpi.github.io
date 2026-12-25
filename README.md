@@ -1,6 +1,6 @@
 # gutierrezgpi.github.io
 
-Código do meu portfólio: [gutierrezgpi.github.io](https://gutierrezgpi.github.io)
+Código do meu portfólio: [gutierrezgpi.com.br](https://gutierrezgpi.com.br)
 
 É uma página única e só explicativa. Ela apresenta minhas frentes de atuação (dados e BI, software web enxuto, computação de borda e IA local), os princípios de engenharia que sigo e alguns projetos. Os projetos que já têm código público levam link para o GitHub. Os que ainda não têm código público aparecem sem link para o GitHub, e alguns levam a uma página de demonstração.
 
